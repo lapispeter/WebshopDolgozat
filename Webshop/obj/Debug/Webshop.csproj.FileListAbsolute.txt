@@ -1,0 +1,8 @@
+C:\Users\lapis\source\repos\Webshop\Webshop\bin\Debug\Webshop.exe.config
+C:\Users\lapis\source\repos\Webshop\Webshop\bin\Debug\Webshop.exe
+C:\Users\lapis\source\repos\Webshop\Webshop\bin\Debug\Webshop.pdb
+C:\Users\lapis\source\repos\Webshop\Webshop\obj\Debug\Webshop.csproj.AssemblyReference.cache
+C:\Users\lapis\source\repos\Webshop\Webshop\obj\Debug\Webshop.csproj.CoreCompileInputs.cache
+C:\Users\lapis\source\repos\Webshop\Webshop\obj\Debug\Webshop.exe
+C:\Users\lapis\source\repos\Webshop\Webshop\obj\Debug\Webshop.pdb
+C:\Users\lapis\source\repos\Webshop\Webshop\obj\Debug\Webshop.exe.config
